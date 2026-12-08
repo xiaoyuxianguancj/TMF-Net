@@ -1,4 +1,4 @@
-# Small-sample transferable deep learning enables growth-year identification and cross-scale multi-omics associations in the precious medicinal orchid *Dendrobium nobile*
+# Small-sample generalizable deep learning enables growth-year identification and cross-scale multi-omics associations in the precious medicinal orchid *Dendrobium nobile*
 This repository provides the research resources for Few-shot transferable deep learning enables growth-year identification and cross-scale multi-omics associations in the precious medicinal orchid *Dendrobium nobile*, including the model implementation, dataset description, and documentation for the mobile application.
 
 ---
@@ -6,7 +6,7 @@ This repository provides the research resources for Few-shot transferable deep l
 ## Abstract
 
 Abstract
-The growth year critically determines the medicinal and economic value of medicinal plants, yet its identification remains dependent on destructive assays. Here, we construct a multi-phenological dataset of Dendrobium nobile and develop TMF-Net, a dynamic–static synergistic framework that encodes cross-phenological growth-rate differences as temporal contrastive features and constructs species-decoupled developmental representations through fine-grained structural enhancement and adaptive fusion. TMF-Net achieves an F1 score of 94.73%, outperforming representative convolutional architectures. Notably, robust generalization is achieved across genus (Bletilla striata) and distinct crop species (banana and tomato), despite substantial morphological divergence and limited sample sizes, indicating transferable modeling capability. Mechanistically, model attention converges on stem nodes undergoing progressive lignification. Integrated transcriptomic and lignin metabolomic analyses further reveal coordinated activation of the lignin biosynthesis pathway, confirming that the learned representations reflect genuine developmental programs rather than incidental phenotypic variation. By linking deep visual features with potential molecular regulatory networks, this work establishes a cross-scale mechanistic framework that advances deep learning from decision visualization to mechanistic verifiability and provides a generalizable paradigm for intelligent assessment of the temporal variation in plant growth status. 
+Non-destructive phenotyping of plant developmental stages remains a grand challenge in plant phenomics, particularly for precious medicinal species where destructive sampling is impractical and annotated datasets are scarce. Using *Dendrobium nobile* as a model species, we constructed a multi-phenological phenotypic dataset and proposed TMF-Net, which encodes cross-phenological phenotypic differences through a temporal attention mechanism and integrates fine-grained structural enhancement with adaptive fusion to combine dynamic evolutionary and static morphological representations. TMF-Net takes two images as input. It reached an F1 of 94.73% on D. nobile, outperforming mainstream architectures. Notably, with limited samples, it can be extended to *Bletilla striata* and to banana and tomato, demonstrating extensibility capability across species and morphologies. Grad-CAM indicates that TMF-Net attends to actively lignifying stem-node regions of D. nobile, consistent with the cellular observations; integrated transcriptomic and lignin metabolomic analyses indicate coordinated changes in key genes and metabolites of the phenylpropanoid pathway, supporting the interpretation that the model attends to lignin deposition rather than to superficial morphological differences. We propose a cross-scale validation framework linking visual, microscopic, and molecular evidence, advancing deep learning from black-box prediction toward interpretability and laying a foundation for non-destructive intelligent assessment of plant growth years. Code and datasets: https://github.com/xiaoyuxianguancj/TMF-Net. 
 
 # 📂 Dataset Description
 
@@ -18,16 +18,3 @@ The two self-constructed datasets of medicinal plants supporting the conclusions
 - [Tomato Growth Stage Recognition Dataset (Kaggle)](https://www.kaggle.com/datasets/swapNilNaique/tomato-data)
 - to evaluate the model’s general temporal modeling capability
 ---
-
-# 🚀 Download Pretrained Model
-
-Due to the large size of the dataset and model files, they are not hosted directly on GitHub.
-
-- The architecture of TMF-Net is available in the model directory.
-
----
-
-# 📱 Mobile Application
-
-- A mobile application was developed based on TMF-Net. Please refer to the App directory for details.  
-
