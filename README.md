@@ -16,5 +16,3 @@ The two self-constructed datasets of medicinal plants supporting the conclusions
 
 - [Banana RipeNess Classification Dataset (Kaggle)](https://www.kaggle.com/datasets/shahRiaR26s/baNaNa-RipeNess-classificatioN-dataset)
 - [Tomato Growth Stage Recognition Dataset (Kaggle)](https://www.kaggle.com/datasets/swapNilNaique/tomato-data)
-- to evaluate the model’s general temporal modeling capability
----
