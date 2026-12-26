@@ -17,7 +17,7 @@ IMAGE_EXTENSIONS = (".jpg", ".png", ".jpeg")
 
 TRAIN_ROOT = "/root/dataset/DNS/train"
 VAL_ROOT = "/root/dataset/DNS/val"
-MODEL_FILENAME = "resnet-18+50.pth"
+MODEL_FILENAME = "TMF-Net.pth"
 LOG_FILENAME = "training_log.txt"
 
 
