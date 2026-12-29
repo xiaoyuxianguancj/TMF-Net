@@ -11,7 +11,7 @@ Non-destructive phenotyping of plant developmental stages remains a grand challe
 # 📂 Dataset Description
 
 ## Self-Constructed Datasets of Two Valuable Medicinal Plant Species
-The two self-constructed datasets of medicinal plants supporting the conclusions of this article are available in the Zenodo repository at https://doi.org/10.5281/zenodo.20177266. The data will be made publicly available upon acceptance of the manuscript.
+(https://pan.baidu.com/s/1wCz9fUCJ5okjhMgU_yBNyA?pwd=krya).
 ## Cross-Crop Temporal Task
 
 - [Banana RipeNess Classification Dataset (Kaggle)](https://www.kaggle.com/datasets/shahRiaR26s/baNaNa-RipeNess-classificatioN-dataset)
